@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.1.1] - 2026-12-07
+
+Logging works again on Droppy 17.
+
+- Droppy 17 is built without Swift's names for the fields of its Pomodoro, so
+  Pomolog saw every field as missing and logged nothing. The fields are the
+  same, in the same order, and the class's Objective-C ivar list still names
+  them, so Pomolog now names them from it by position. A section and the
+  active selection are named by Droppy 16's field order, and the run mode by
+  its case order. Every value is still type-checked, a section whose colour is
+  not a colour is refused, and if the fields stop lining up Pomolog says so and
+  logs nothing rather than guessing.
+
 ## [2.1.0] - 2026-11-18
 
 Your focus sessions now climb mountains. Nothing changes in how sessions are
